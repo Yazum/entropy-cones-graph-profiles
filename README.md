@@ -1,6 +1,6 @@
 # Entropy Cones as Exposed Faces of Graph Homomorphism Profiles
 
-Lean certificate for the English Hexagon manuscript dated 14 December 2026.
+Lean certificate for the 15-page English Hexagon manuscript dated 14 December 2026.
 The main entry point is [Geometry.lean](Papers/EntropyConesInGraphHomomorphismProfiles/Geometry.lean).
 The paper's numbering is used below. References to earlier numbering inside supporting lemmas refer to earlier versions of the same argument.
 
@@ -36,7 +36,7 @@ open EntropyConesInGraphHomomorphismProfiles.Geometry
 |---|---|---|
 | Theorem 1.1: entire exposed faces for the same list of graphs; the larger density face and its zero slice | [`two_faces`, `Faces`](Papers/EntropyConesInGraphHomomorphismProfiles/Geometry/Faces.lean) | None |
 | Corollary 1.2: nonpolyhedrality of both cones | [`nonpolyhedral_pair`](Papers/EntropyConesInGraphHomomorphismProfiles/Geometry/Faces.lean) | None |
-| Corollary 1.2 and §6: nonsemialgebraicity, exclusion of finite semidefinite lifts and finite polynomial descriptions with auxiliary variables, and the sets of valid real exponents | [`geometry`, `Obstructions`](Papers/EntropyConesInGraphHomomorphismProfiles/Geometry/Obstructions.lean) | [`Takahashi`](Papers/EntropyConesInGraphHomomorphismProfiles/Geometry/Takahashi.lean) |
+| Corollary 1.2 and §6: nonsemialgebraicity, exclusion of finite semidefinite lifts and finite polynomial descriptions with auxiliary variables, and nonsemialgebraicity of both sets of valid real exponents (§6.2) | [`geometry`, `Obstructions`](Papers/EntropyConesInGraphHomomorphismProfiles/Geometry/Obstructions.lean) | [`Takahashi`](Papers/EntropyConesInGraphHomomorphismProfiles/Geometry/Takahashi.lean) |
 | Theorem 1.3: a single density comparison with equal positive edge counts, exact connectivity, a fixed core and bounded components after deleting the anchors | [`one_comparison`](Papers/EntropyConesInGraphHomomorphismProfiles/Geometry/Comparisons.lean) | None |
 | Corollary 1.4: no uniform finite test size, even with tensor products | [`no_fixed_test_size`](Papers/EntropyConesInGraphHomomorphismProfiles/Geometry/Comparisons.lean) | None |
 
@@ -61,8 +61,8 @@ relate the conventions for alphabets, logarithms, closure and semialgebraic sets
 
 The formal statements and proofs, not the manuscript text, are the objects
 checked. The proof of the semidefinite obstruction uses Gram factorization.
-Numerical illustrations and the external estimates discussed in §6.2 are not
-additional formal theorems in this package.
+The flat-boundary example in §6.1 illustrates Takahashi's argument. The
+estimates for that example are not separately formalized in this package.
 
 ## Attribution and license
 
